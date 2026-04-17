@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUTRIKIDS | Consultoria e Soluções Nutricionais</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #5D4037; /* Marrom Profundo */
+            --secondary: #8D6E63; /* Marrom Médio */
+            --accent: #D7CCC8; /* Bege Claro */
+            --bg: #F5F5F5; /* Cinza Quase Branco */
+            --text: #2D2D2D;
+            --white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+
+        /* Header */
+        header { background: var(--primary); color: var(--white); padding: 2rem 5%; text-align: center; }
+        header h1 { letter-spacing: 2px; font-weight: 300; }
+        nav { margin-top: 1rem; }
+        nav a { color: var(--accent); margin: 0 15px; text-decoration: none; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+
+        .section-title { text-align: center; margin-bottom: 40px; color: var(--primary); text-transform: uppercase; }
+
+        /* Kits Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+
+        .card { background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-bottom: 4px solid var(--secondary); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card-content { padding: 20px; }
+        .card-tag { display: inline-block; background: var(--accent); color: var(--primary); padding: 4px 10px; font-size: 0.75rem; font-weight: bold; margin-bottom: 10px; border-radius: 3px; }
+        .card h3 { margin-bottom: 10px; color: var(--primary); }
+        .card ul { list-style: none; font-size: 0.9rem; margin-bottom: 15px; }
+        .card ul li { margin-bottom: 5px; color: #555; }
+
+        /* Preços/Planos */
+        .planos { background: var(--accent); padding: 60px 5%; margin: 40px 0; border-radius: 15px; text-align: center; }
+        .planos-grid { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 30px; }
+        .plan-item { background: var(--white); padding: 30px; width: 250px; border-radius: 10px; border: 1px solid var(--secondary); }
+        .plan-item h4 { color: var(--primary); margin-bottom: 15px; }
+        .price { font-size: 1.5rem; font-weight: bold; color: var(--secondary); }
+
+        /* Consultoria */
+        .consultoria { background: var(--primary); color: var(--white); padding: 50px; border-radius: 8px; text-align: center; }
+        .consultoria h2 { margin-bottom: 20px; }
+        .btn { display: inline-block; background: var(--accent); color: var(--primary); padding: 12px 30px; text-decoration: none; font-weight: bold; margin-top: 20px; border-radius: 5px; }
+
+        footer { text-align: center; padding: 40px; color: var(--secondary); font-size: 0.8rem; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NUTRIKIDS</h1>
+    <p>Soluções Nutricionais para o Desenvolvimento Infantil</p>
+    <nav>
+        <a href="#kits">Kits</a>
+        <a href="#planos">Planos</a>
+        <a href="#dicas">Dicas Técnicas</a>
+        <a href="#acompanhamento">Acompanhamento</a>
+    </nav>
+</header>
+
+<div class="container" id="kits">
+    <h2 class="section-title">Kits Especializados</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="card-content">
+                <span class="card-tag">RESTRIÇÃO DE LACTOSE</span>
+                <h3>Kit Equilíbrio Sencível</h3>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> 1 Bebida de Amêndoas com Cacau</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Muffin de Cenoura e Sementes</li>
+                    <li><i class="fa-solid fa-check"></i> Mix de Frutas da Estação</li>
+                </ul>
+                <p>Focado em aporte de cálcio vegetal e alta digestibilidade.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <span class="card-tag">CONTROLE GLICÊMICO (DIABETES)</span>
+                <h3>Kit Gly-Control Kids</h3>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Biscoitos de Aveia e Canela (Sem açúcar)</li>
+                    <li><i class="fa-solid fa-check"></i> Palitos de Vegetais com Hummus</li>
+                    <li><i class="fa-solid fa-check"></i> Iogurte Natural com Chia</li>
+                </ul>
+                <p>Combina fibras solúveis e proteínas para baixo índice glicêmico.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <span class="card-tag">SEM GLÚTEN</span>
+                <h3>Kit Vita-Free</h3>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Mini Sanduíche em Pão de Milho Artesanal</li>
+                    <li><i class="fa-solid fa-check"></i> Chips de Batata Doce Assada</li>
+                    <li><i class="fa-solid fa-check"></i> Suco de Fruta Natural (Integral)</li>
+                </ul>
+                <p>Segurança total contra contaminação cruzada e rico em energia.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="planos" id="planos">
+    <h2 class="section-title">Programas de Fornecimento</h2>
+    <p>Escolha a periodicidade ideal para a rotina escolar do seu filho.</p>
+    <div class="planos-grid">
+        <div class="plan-item">
+            <h4>Experimental</h4>
+            <p>1 Dia (Kit Avulso)</p>
+            <p class="price">R$ 28,00</p>
+        </div>
+        <div class="plan-item" style="border-width: 3px;">
+            <h4>Executivo</h4>
+            <p>3 Dias (Semanal Parcial)</p>
+            <p class="price">R$ 75,00</p>
+        </div>
+        <div class="plan-item">
+            <h4>Integral</h4>
+            <p>5 Dias (Semana Completa)</p>
+            <p class="price">R$ 115,00</p>
+        </div>
+    </div>
+</section>
+
+<div class="container" id="acompanhamento">
+    <div class="consultoria">
+        <h2>Acompanhamento Nutricional Personalizado</h2>
+        <p>Mais do que lanches, oferecemos uma gestão nutricional completa. Avaliação clínica, montagem de cardápio individualizado e suporte direto com especialista.</p>
+        <a href="#" class="btn">SOLICITAR CONSULTORIA PROFISSIONAL</a>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 NUTRIKIDS - Soluções em Nutrição Infantil. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
